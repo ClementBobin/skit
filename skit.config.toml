@@ -1,0 +1,6 @@
+title = "Skit Demo"
+scripts_dir = "scripts"
+ignore = ["node_modules", ".git", ".github", "dist"]
+
+[env]
+SKIT_HELLO = "world"
